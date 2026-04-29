@@ -2,7 +2,6 @@
 
 A Vue.js 3 app for managing events, with Vuex, Vue Router, Bootstrap 5, and VCalendar.
 
-**Repository:** [github.com/Mohamed343173/event-manager](https://github.com/Mohamed343173/event-manager)
 
 ## Project setup
 
