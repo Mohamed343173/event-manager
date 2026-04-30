@@ -30,3 +30,11 @@ Output is generated under `dist/`.
 ## Customize configuration
 
 See the [Vue CLI configuration reference](https://cli.vuejs.org/config/).
+
+## Demo Video
+
+<video controls width="900" src="./public/test-vuex-demo.mp4">
+  Your browser does not support the video tag.
+</video>
+
+[Download / open the demo video](./public/test-vuex-demo.mp4)
